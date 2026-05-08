@@ -1,0 +1,11 @@
+Loading pipeline components...:   0%|          | 0/5 [00:00<?, ?it/s]Loading pipeline components...:  20%|¨€¨€        | 1/5 [00:00<00:00,  7.63it/s]An error occurred while trying to fetch C:\Users\William\.cache\huggingface\hub\models--segmind--tiny-sd\snapshots\cad0bd7495fa6c4bcca01b19a723dc91627fe84f\unet: Error no file named diffusion_pytorch_model.safetensors found in directory C:\Users\William\.cache\huggingface\hub\models--segmind--tiny-sd\snapshots\cad0bd7495fa6c4bcca01b19a723dc91627fe84f\unet.
+Defaulting to unsafe serialization. Pass `allow_pickle=False` to raise an error instead.
+Loading pipeline components...:  40%|¨€¨€¨€¨€      | 2/5 [00:00<00:00,  5.44it/s]An error occurred while trying to fetch C:\Users\William\.cache\huggingface\hub\models--segmind--tiny-sd\snapshots\cad0bd7495fa6c4bcca01b19a723dc91627fe84f\vae: Error no file named diffusion_pytorch_model.safetensors found in directory C:\Users\William\.cache\huggingface\hub\models--segmind--tiny-sd\snapshots\cad0bd7495fa6c4bcca01b19a723dc91627fe84f\vae.
+Defaulting to unsafe serialization. Pass `allow_pickle=False` to raise an error instead.
+Loading pipeline components...: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 5/5 [00:00<00:00, 13.05it/s]Loading pipeline components...: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 5/5 [00:00<00:00, 10.97it/s]
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+forrtl: error (200): program aborting due to window-CLOSE event
+Image              PC                Routine            Line        Source             
+KERNELBASE.dll     00007FFF384BA3CD  Unknown               Unknown  Unknown
+KERNEL32.DLL       00007FFF391CE8D7  Unknown               Unknown  Unknown
+ntdll.dll          00007FFF3AAEC3FC  Unknown               Unknown  Unknown
